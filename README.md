@@ -1,7 +1,7 @@
 # 街口指挥家 — Android Gradle 工程（Unity 导出）
 
 本仓库是 Unity 工程用 Export Project 在本地导出的 Android Gradle 工程，供云端打包使用。
-Unity 源码工程在 [block-conductor](https://github.com/laodou050505-spec/block-conductor)，本工程由其提交 `85d8c67fc2c624558a4264a639d006ef24b45d71` 导出。
+Unity 源码工程在 [block-conductor](https://github.com/laodou050505-spec/block-conductor)，本工程由其提交 `454bc4eda16dd446fa65d1d4cc87e9e4a3b78a12` 导出。
 
 - Unity 6000.5.5f1，脚本后端 IL2CPP
 - IL2CPP 已预编译：libil2cpp.so 在 unityLibrary/src/main/jniLibs/arm64-v8a；Il2CppOutputProject 已移除，buildIl2Cpp 任务保留原样并在 unityLibrary/build.gradle 末尾禁用；清单见 .vibelab-prebuilt.json
